@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Widson Rodrigues — Desenvolvedor backend" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Ubuntu, Arial, sans-serif">
+<title>Widson Rodrigues — Desenvolvedor backend</title>
+<defs>
+  <linearGradient id="h-acento" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#2DD4BF"/>
+    <stop offset="0.55" stop-color="#38BDF8"/>
+    <stop offset="1" stop-color="#A78BFA"/>
+  </linearGradient>
+  <linearGradient id="h-painel" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#131C28"/>
+    <stop offset="1" stop-color="#0B1018"/>
+  </linearGradient>
+  <pattern id="h-grade" width="32" height="32" patternUnits="userSpaceOnUse">
+    <path d="M32 0H0V32" fill="none" stroke="#1F2B3A" stroke-width="1" opacity="0.45"/>
+  </pattern>
+  <radialGradient id="h-brilho" cx="0.82" cy="0.1" r="0.7">
+    <stop offset="0" stop-color="#38BDF8" stop-opacity="0.16"/>
+    <stop offset="1" stop-color="#38BDF8" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="h-brilho2" cx="0.05" cy="1" r="0.6">
+    <stop offset="0" stop-color="#A78BFA" stop-opacity="0.12"/>
+    <stop offset="1" stop-color="#A78BFA" stop-opacity="0"/>
+  </radialGradient>
+  <clipPath id="h-l0"><rect x="650" y="106" width="470" height="28"><animate attributeName="width" values="0;0;470;470" keyTimes="0;0.1094;0.2005;1" dur="5.48s" begin="0s" fill="freeze"/></rect></clipPath>
+  <clipPath id="h-l1"><rect x="650" y="138" width="470" height="28"><animate attributeName="width" values="0;0;470;470" keyTimes="0;0.2644;0.2735;1" dur="5.48s" begin="0s" fill="freeze"/></rect></clipPath>
+  <clipPath id="h-l2"><rect x="650" y="170" width="470" height="28"><animate attributeName="width" values="0;0;470;470" keyTimes="0;0.2954;0.5989;1" dur="5.48s" begin="0s" fill="freeze"/></rect></clipPath>
+  <clipPath id="h-l3"><rect x="650" y="202" width="470" height="28"><animate attributeName="width" values="0;0;470;470" keyTimes="0;0.6627;0.6718;1" dur="5.48s" begin="0s" fill="freeze"/></rect></clipPath>
+  <clipPath id="h-l4"><rect x="650" y="234" width="470" height="28"><animate attributeName="width" values="0;0;470;470" keyTimes="0;0.6937;0.8742;1" dur="5.48s" begin="0s" fill="freeze"/></rect></clipPath>
+  <clipPath id="h-l5"><rect x="650" y="266" width="470" height="28"><animate attributeName="width" values="0;0;470;470" keyTimes="0;0.9380;0.9471;1" dur="5.48s" begin="0s" fill="freeze"/></rect></clipPath>
+  <clipPath id="h-l6"><rect x="650" y="298" width="470" height="28"><animate attributeName="width" values="0;0;470;470" keyTimes="0;0.9690;0.9781;1" dur="5.48s" begin="0s" fill="freeze"/></rect></clipPath>
+</defs>
+<style>
+
+  
+  .fluxo { stroke-dasharray: 5 9; animation: fluir 1.4s linear infinite; }
+  @keyframes fluir { to { stroke-dashoffset: -28; } }
+  .pulso { animation: pulso 2.4s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+  @keyframes pulso { 0%,100% { opacity: .35; } 50% { opacity: 1; } }
+  .cursor { animation: piscar 1s steps(1) infinite; }
+  @keyframes piscar { 50% { opacity: 0; } }
+
+</style>
+  
+  <rect x="1" y="1" width="1198" height="438" rx="18" fill="url(#h-painel)" stroke="#1F2B3A" stroke-width="1.5"/>
+  <rect x="1" y="1" width="1198" height="438" rx="18" fill="url(#h-grade)" opacity="0.55"/>
+  <rect x="1" y="1" width="1198" height="438" rx="18" fill="url(#h-brilho)"/>
+  <rect x="1" y="1" width="1198" height="438" rx="18" fill="url(#h-brilho2)"/>
+  <rect x="1" y="1" width="1198" height="4" rx="2" fill="url(#h-acento)" opacity="0.9"/>
+
+  <g class="surgir">
+    <circle class="pulso" cx="72" cy="86" r="6" fill="#2DD4BF"/>
+    <text x="88" y="92" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'DejaVu Sans Mono', monospace" font-size="16" fill="#8B98A9">widson64x / README.md</text>
+  </g>
+  <g class="surgir" style="animation-delay:.15s">
+    <text x="62" y="170" font-size="58" font-weight="700" fill="#E6EDF3" letter-spacing="-1">Widson Rodrigues</text>
+  </g>
+  <g class="surgir" style="animation-delay:.3s">
+    <text x="64" y="216" font-size="25" font-weight="600" fill="url(#h-acento)">Desenvolvedor backend · Luft Logistics</text>
+  </g>
+  <g class="surgir" style="animation-delay:.45s">
+    <text x="64" y="264" font-size="20" fill="#8B98A9">Construo a plataforma e os sistemas internos</text>
+    <text x="64" y="292" font-size="20" fill="#8B98A9">que a operação logística usa todos os dias.</text>
+  </g>
+  <g class="surgir" style="animation-delay:.6s"><g transform="translate(64.0,330.0)"><rect width="85.5" height="34" rx="17.0" fill="#2DD4BF" fill-opacity="0.10" stroke="#2DD4BF" stroke-opacity="0.45"/><text x="42.8" y="22.8" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'DejaVu Sans Mono', monospace" font-size="16" fill="#2DD4BF">Python</text></g><g transform="translate(159.5,330.0)"><rect width="75.6" height="34" rx="17.0" fill="#2DD4BF" fill-opacity="0.10" stroke="#2DD4BF" stroke-opacity="0.45"/><text x="37.8" y="22.8" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'DejaVu Sans Mono', monospace" font-size="16" fill="#2DD4BF">Flask</text></g><g transform="translate(245.1,330.0)"><rect width="95.4" height="34" rx="17.0" fill="#2DD4BF" fill-opacity="0.10" stroke="#2DD4BF" stroke-opacity="0.45"/><text x="47.7" y="22.8" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'DejaVu Sans Mono', monospace" font-size="16" fill="#2DD4BF">FastAPI</text></g><g transform="translate(350.6,330.0)"><rect width="125.2" height="34" rx="17.0" fill="#2DD4BF" fill-opacity="0.10" stroke="#2DD4BF" stroke-opacity="0.45"/><text x="62.6" y="22.8" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'DejaVu Sans Mono', monospace" font-size="16" fill="#2DD4BF">PostgreSQL</text></g><g transform="translate(485.8,330.0)"><rect width="85.5" height="34" rx="17.0" fill="#2DD4BF" fill-opacity="0.10" stroke="#2DD4BF" stroke-opacity="0.45"/><text x="42.8" y="22.8" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'DejaVu Sans Mono', monospace" font-size="16" fill="#2DD4BF">Docker</text></g></g>
+  <g class="surgir" style="animation-delay:.75s">
+    <text x="64" y="404" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'DejaVu Sans Mono', monospace" font-size="15" fill="#566273">Brasil  ·  Ciência da Computação @ UNIP</text>
+  </g>
+  
+  <g>
+    <rect x="628" y="52" width="516" height="336" rx="14" fill="#0B1018" fill-opacity="0.88" stroke="#1F2B3A" stroke-width="1.5"/>
+    <path d="M628 66 a14 14 0 0 1 14 -14 h488 a14 14 0 0 1 14 14 v26 h-516 z" fill="#131C28"/>
+    <line x1="628" y1="92" x2="1144" y2="92" stroke="#1F2B3A"/>
+    <circle cx="650" cy="72" r="6" fill="#FF5F57"/>
+    <circle cx="670" cy="72" r="6" fill="#FEBC2E"/>
+    <circle cx="690" cy="72" r="6" fill="#28C840"/>
+    <text x="886.0" y="77" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#8B98A9">~/projetos/luft — bash</text>
+    <text x="654" y="126" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'DejaVu Sans Mono', monospace" font-size="16" clip-path="url(#h-l0)"><tspan fill="#2DD4BF">$</tspan> <tspan fill="#E6EDF3">whoami</tspan></text><text x="654" y="158" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'DejaVu Sans Mono', monospace" font-size="16" clip-path="url(#h-l1)"><tspan fill="#8B98A9">widson · backend, dados e automação</tspan></text><text x="654" y="190" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'DejaVu Sans Mono', monospace" font-size="16" clip-path="url(#h-l2)"><tspan fill="#2DD4BF">$</tspan> <tspan fill="#E6EDF3">luftbase projeto criar Luft-Sentinela</tspan></text><text x="654" y="222" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'DejaVu Sans Mono', monospace" font-size="16" clip-path="url(#h-l3)"><tspan fill="#2DD4BF">✓ projeto no padrão da plataforma</tspan></text><text x="654" y="254" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'DejaVu Sans Mono', monospace" font-size="16" clip-path="url(#h-l4)"><tspan fill="#2DD4BF">$</tspan> <tspan fill="#E6EDF3">luftbase sistema criar</tspan></text><text x="654" y="286" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'DejaVu Sans Mono', monospace" font-size="16" clip-path="url(#h-l5)"><tspan fill="#2DD4BF">✓ schema, role e segredo no Vault</tspan></text><text x="654" y="318" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'DejaVu Sans Mono', monospace" font-size="16" clip-path="url(#h-l6)"><tspan fill="#2DD4BF">✓ pronto: python App.py</tspan></text>
+    <g class="surgir" style="animation-delay:5.48s"><text x="654" y="350" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'DejaVu Sans Mono', monospace" font-size="16" fill="#2DD4BF">$</text><rect class="cursor" x="672" y="335" width="10" height="19" fill="#2DD4BF"/></g>
+  </g>
+</svg>

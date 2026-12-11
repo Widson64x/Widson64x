@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="330" viewBox="0 0 400 330" role="img" aria-label="LastDawn — game dev" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Ubuntu, Arial, sans-serif">
+<title>LastDawn — game dev</title>
+<defs>
+  <linearGradient id="c-acento" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#2DD4BF"/>
+    <stop offset="0.55" stop-color="#38BDF8"/>
+    <stop offset="1" stop-color="#A78BFA"/>
+  </linearGradient>
+  <linearGradient id="c-painel" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#131C28"/>
+    <stop offset="1" stop-color="#0B1018"/>
+  </linearGradient>
+  <pattern id="c-grade" width="32" height="32" patternUnits="userSpaceOnUse">
+    <path d="M32 0H0V32" fill="none" stroke="#1F2B3A" stroke-width="1" opacity="0.45"/>
+  </pattern>
+  <linearGradient id="c-tile" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#FBBF24"/>
+    <stop offset="1" stop-color="#FBBF24" stop-opacity="0.55"/>
+  </linearGradient>
+  <radialGradient id="c-brilho" cx="0" cy="0" r="0.9">
+    <stop offset="0" stop-color="#FBBF24" stop-opacity="0.13"/>
+    <stop offset="1" stop-color="#FBBF24" stop-opacity="0"/>
+  </radialGradient>
+</defs>
+<style>
+
+  
+</style>
+  
+  <rect x="1" y="1" width="398" height="328" rx="18" fill="url(#c-painel)" stroke="#1F2B3A" stroke-width="1.5"/>
+  <rect x="1" y="1" width="398" height="328" rx="18" fill="url(#c-brilho)"/>
+  <rect x="32" y="32" width="58" height="58" rx="16" fill="url(#c-tile)"/>
+  <text x="61.0" y="70.0" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'DejaVu Sans Mono', monospace" font-size="24" font-weight="800" fill="#0B1018">LD</text>
+  <text x="110" y="59.0" font-size="25" font-weight="700" fill="#E6EDF3">LastDawn</text>
+  <text x="111" y="85.0" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'DejaVu Sans Mono', monospace" font-size="13" letter-spacing="1.5" fill="#FBBF24">GAME DEV</text>
+  <text x="32" y="308" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'DejaVu Sans Mono', monospace" font-size="12.5" fill="#566273">repositório público</text>
+  <text x="32" y="136" font-size="17" fill="#C3CDD9">Jogo em Unity com URP, cutscenes e</text><text x="32" y="162" font-size="17" fill="#C3CDD9">animações. Meu laboratório de C#</text><text x="32" y="188" font-size="17" fill="#C3CDD9">fora do mundo corporativo.</text>
+  <g transform="translate(32.0,256.0)"><rect width="66.3" height="30" rx="15.0" fill="#FBBF24" fill-opacity="0.10" stroke="#FBBF24" stroke-opacity="0.45"/><text x="33.1" y="19.7" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#FBBF24">Unity</text></g><g transform="translate(106.3,256.0)"><rect width="42.1" height="30" rx="15.0" fill="#FBBF24" fill-opacity="0.10" stroke="#FBBF24" stroke-opacity="0.45"/><text x="21.1" y="19.7" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#FBBF24">C#</text></g><g transform="translate(156.4,256.0)"><rect width="50.2" height="30" rx="15.0" fill="#FBBF24" fill-opacity="0.10" stroke="#FBBF24" stroke-opacity="0.45"/><text x="25.1" y="19.7" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#FBBF24">URP</text></g>
+</svg>

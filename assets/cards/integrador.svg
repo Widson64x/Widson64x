@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="316" viewBox="0 0 600 316" role="img" aria-label="Integrador — integrações" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Ubuntu, Arial, sans-serif">
+<title>Integrador — integrações</title>
+<defs>
+  <linearGradient id="c-acento" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#2DD4BF"/>
+    <stop offset="0.55" stop-color="#38BDF8"/>
+    <stop offset="1" stop-color="#A78BFA"/>
+  </linearGradient>
+  <linearGradient id="c-painel" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#131C28"/>
+    <stop offset="1" stop-color="#0B1018"/>
+  </linearGradient>
+  <pattern id="c-grade" width="32" height="32" patternUnits="userSpaceOnUse">
+    <path d="M32 0H0V32" fill="none" stroke="#1F2B3A" stroke-width="1" opacity="0.45"/>
+  </pattern>
+  <linearGradient id="c-tile" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#FBBF24"/>
+    <stop offset="1" stop-color="#FBBF24" stop-opacity="0.55"/>
+  </linearGradient>
+  <radialGradient id="c-brilho" cx="0" cy="0" r="0.9">
+    <stop offset="0" stop-color="#FBBF24" stop-opacity="0.13"/>
+    <stop offset="1" stop-color="#FBBF24" stop-opacity="0"/>
+  </radialGradient>
+</defs>
+<style>
+
+  
+</style>
+  
+  <rect x="1" y="1" width="598" height="314" rx="18" fill="url(#c-painel)" stroke="#1F2B3A" stroke-width="1.5"/>
+  <rect x="1" y="1" width="598" height="314" rx="18" fill="url(#c-brilho)"/>
+  <rect x="32" y="32" width="64" height="64" rx="16" fill="url(#c-tile)"/>
+  <text x="64.0" y="73.0" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'DejaVu Sans Mono', monospace" font-size="26" font-weight="800" fill="#0B1018">IN</text>
+  <text x="116" y="62.0" font-size="28" font-weight="700" fill="#E6EDF3">Integrador</text>
+  <text x="117" y="88.0" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'DejaVu Sans Mono', monospace" font-size="13" letter-spacing="1.5" fill="#FBBF24">INTEGRAÇÕES</text>
+  <text x="570" y="44" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'DejaVu Sans Mono', monospace" font-size="12.5" fill="#566273">privado · luft</text>
+  <text x="32" y="142" font-size="18" fill="#C3CDD9">Ponte entre WMS, TMS/ERP e clientes: reintegração</text><text x="32" y="170" font-size="18" fill="#C3CDD9">por SFTP, envio de XMLs e o FASTLINE, que sugere</text><text x="32" y="198" font-size="18" fill="#C3CDD9">ondas de separação por afinidade de SKU.</text>
+  <g transform="translate(32.0,256.0)"><rect width="69.4" height="30" rx="15.0" fill="#FBBF24" fill-opacity="0.10" stroke="#FBBF24" stroke-opacity="0.45"/><text x="34.7" y="20.0" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'DejaVu Sans Mono', monospace" font-size="14" fill="#FBBF24">Flask</text></g><g transform="translate(109.4,256.0)"><rect width="78.1" height="30" rx="15.0" fill="#FBBF24" fill-opacity="0.10" stroke="#FBBF24" stroke-opacity="0.45"/><text x="39.0" y="20.0" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'DejaVu Sans Mono', monospace" font-size="14" fill="#FBBF24">Oracle</text></g><g transform="translate(195.5,256.0)"><rect width="112.8" height="30" rx="15.0" fill="#FBBF24" fill-opacity="0.10" stroke="#FBBF24" stroke-opacity="0.45"/><text x="56.4" y="20.0" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'DejaVu Sans Mono', monospace" font-size="14" fill="#FBBF24">SQL Server</text></g><g transform="translate(316.3,256.0)"><rect width="60.7" height="30" rx="15.0" fill="#FBBF24" fill-opacity="0.10" stroke="#FBBF24" stroke-opacity="0.45"/><text x="30.4" y="20.0" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'DejaVu Sans Mono', monospace" font-size="14" fill="#FBBF24">SFTP</text></g>
+</svg>

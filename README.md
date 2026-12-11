@@ -1,81 +1,72 @@
-<h1 align="center">🚀 Widson Rodrigues • <em>@widson.dev</em></h1>
-<p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&pause=1200&center=true&vCenter=true&width=900&lines=Backend+%E2%80%A2+APIs+%E2%80%A2+Dados+%E2%80%A2+Automa%C3%A7%C3%A3o;Python+(Flask%2FFastAPI)+%7C+SQL+%7C+Docker;C%C3%B3digo+limpo%2C+r%C3%A1pido+e+confi%C3%A1vel" alt="Typing SVG" />
-  </a>
-</p>
+<div align="center">
 
-<p align="center">
-  <a href="mailto:widsonrodrigues3@gmail.com"><img src="https://img.shields.io/badge/Email-Contactar-informational?logo=gmail"/></a>
-  <a href="https://www.linkedin.com/in/widsonaraujo" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-Conectar-blue?logo=linkedin"/></a>
-  <a href="https://github.com/Widson64x?tab=followers"><img src="https://img.shields.io/github/followers/Widson64x?label=Seguidores&style=flat"/></a>
-  <img src="https://komarev.com/ghpvc/?username=Widson64x&label=Visualizações%20do%20Perfil"/>
-</p>
+<img src="assets/hero.svg" width="100%" alt="Widson Rodrigues — Desenvolvedor backend na Luft Logistics. Construo a plataforma e os sistemas internos que a operação logística usa todos os dias."/>
 
-## Resumo Profissional
+<br/><br/>
 
-- **Trainee de Sistemas** no departamento de TI da LUFT, com forte foco em **Inovação e Desenvolvimento**. Atuo na construção de soluções ponta a ponta envolvendo **Backend (Python/Flask/FastAPI)**, **APIs REST**, e **Integração de Dados (ETL)**.
-- Estudante de **Ciência da Computação** na UNIP. Entusiasta de **Inteligência Artificial (AGI e LLMs)**, explorando ativamente integrações e modelos para otimização de documentações e processos.
-- Experiência prática na criação de **ferramentas internas** estratégicas, como o módulo de controle "Real x Orçado" (Luft Control) e sistemas de monitoramento de infraestrutura (conexões RDP).
-- Versatilidade com bancos de dados relacionais e analíticos (**PostgreSQL, SQL Server, DuckDB**) e deployment focado em confiabilidade utilizando **Docker** e **Linux (Gunicorn + systemd)**.
-- Desenvolvedor multidisciplinar: além do ecossistema Python, construo aplicações pessoais de gestão financeira (ApexFin/Nexus) e exploro o ecossistema **C#/.NET** e desenvolvimento na engine **Unity**.
+<img src="assets/secoes/sobre.svg" width="100%" alt="01 · Sobre mim"/>
 
-## Minhas Ferramentas
-<p>
-  <img title="Python" alt="Python" height="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg"/>
-  <img title="Flask" alt="Flask" height="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg"/>
-  <img title="FastAPI" alt="FastAPI" height="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg"/>
-  <img title="PostgreSQL" alt="PostgreSQL" height="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg"/>
-  <img title="SqlServer" alt="SqlServer" height="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-original-wordmark.svg" />
-  <img title="Docker" alt="Docker" height="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg"/>
-  <img title="C#" alt="C#" height="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg"/>
-  <img title="Linux" alt="Linux" height="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg"/>
-  <img title="Pandas" alt="Pandas" height="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg"/>
-  <img title="JavaScript" alt="JavaScript" height="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg"/>
-</p>
+</div>
 
-## Minhas Especialidades
-- **Backend & APIs** — Construção de APIs robustas e escaláveis com Python (Flask e FastAPI) e exploração do ecossistema C#, focando em rotas limpas, autenticação e gestão de arquivos.
-- **Inteligência Artificial Aplicada** — Integração com APIs de LLMs (como Gemini e GROQ) e configuração de ambientes como Open WebUI para potencializar ferramentas e documentação inteligente.
-- **Engenharia de Dados & ETL** — Ingestão e limpeza de dados (PDF/Excel/SQL), normalização de bases com Pandas e DuckDB para geração de KPIs e relatórios financeiros automatizados.
-- **Automação & Infraestrutura** — Criação de scripts para monitoramento de servidores (batch jobs, schedulers, watchers) e orquestração de ambientes utilizando Docker.
-- **Observabilidade & Segurança** — Logs estruturados, monitoramento de saúde das aplicações (healthchecks), gestão segura de variáveis (.env) e post-mortems objetivos.
+Sou desenvolvedor na **Luft Logistics** e cuido do ecossistema web interno de ponta a ponta: escrevi o **LuftBase**, a plataforma em Python sobre a qual os sistemas da empresa rodam, e os sistemas que vivem em cima dela: planejamento aéreo de cargas, integrações com WMS e ERP, monitoramento de servidores, controladoria, documentação e extração de DANFE com IA.
 
-## Estatísticas do GitHub
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Widson64x&show_icons=true&theme=transparent&rank_icon=github&locale=pt-br"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Widson64x&layout=compact&theme=transparent&locale=pt-br"/>
-</p>
+Também mantenho os legados em **C#/.NET** (WinForms e ASP.NET MVC), escrevo muito **SQL** contra o TMS e o ERP, e faço o deploy em **Linux com Docker e nginx**. Estudo **Ciência da Computação na UNIP**.
 
-<p align="center">
-  <img height="185" src="https://streak-stats.demolab.com?user=Widson64x&theme=transparent&hide_border=true&locale=pt-br"/>
-</p>
+> Gosto de código que explica o negócio, de testes que deixam mexer sem medo e de sistema que responde na tela tudo o que o usuário faz.
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Widson64x&theme=github-compact&area=true&hide_border=true"/>
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Widson64x&theme=onedark&no-frame=true&row=1&column=6"/>
-</p>
+<br/>
 
-## Visão Geral de Métricas
-<p align="center">
-  <img src="./metrics.svg" alt="metrics (auto)" />
-</p>
+<img src="assets/secoes/plataforma.svg" width="100%" alt="02 · A plataforma"/>
 
-## Projetos em Destaque
+<img src="assets/plataforma.svg" width="100%" alt="LuftBase: framework em Python com login LDAP e SSO, RBAC, auditoria, Vault, painel de controle, CLI e mais de 1.000 testes. Sustenta Workspace, ConnectAir, Integrador, Control, Docs, Sentinela e API IA."/>
 
-| Project | Preview | Stack |
-|---|---|---|
-| Flask CRM | <a href="./assets/sales-funnel.png"><img src="./assets/sales-funnel.png" alt="sales-funnel" height="64"/></a> | Flask • Ploty • PostgreSQL • Pandas |
-| LuftDocs | <a href="./assets/luft-docs.png"><img src="./assets/luft-docs.png" alt="Luft-Docs" height="56"/></a> | Flask • Bootstrap • Markdown • IA |
+<br/><br/>
 
-## Minhas Contribuições
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Widson64x/Widson64x/output/snake.svg" alt="snake" />
-</p>
+<img src="assets/secoes/sistemas.svg" width="100%" alt="03 · Sistemas que construí"/>
 
-## Contato
-- ✉️ Email: **widsonrodrigues3@gmail.com**
-- 💼 LinkedIn: **Widson Rodrigues**
+<img src="assets/cards/connectair.svg" width="49%" alt="ConnectAir — planejamento do transporte aéreo de cargas"/>
+<img src="assets/cards/integrador.svg" width="49%" alt="Integrador — integrações entre WMS, TMS/ERP e clientes"/>
+<img src="assets/cards/sentinela.svg" width="49%" alt="Sentinela — monitoramento de servidores Windows e Linux"/>
+<img src="assets/cards/api-ia.svg" width="49%" alt="API IA — extração de DANFE com IA"/>
+<img src="assets/cards/control.svg" width="49%" alt="Control — DRE, budget e razão contábil"/>
+<img src="assets/cards/docs.svg" width="49%" alt="Docs + LIA — documentação viva com assistente de IA"/>
+
+<br/><br/>
+
+<img src="assets/secoes/pessoais.svg" width="100%" alt="04 · Projetos pessoais"/>
+
+<img src="assets/cards/lifepaz.svg" width="32%" alt="Life Paz — app Flutter + FastAPI do projeto de extensão da UNIP"/>
+<a href="https://github.com/Widson64x/Nexus"><img src="assets/cards/nexus.svg" width="32%" alt="Nexus — sistema operacional pessoal self-hosted"/></a>
+<a href="https://github.com/Widson64x/LastDawn-2026-04-19_12-42-40"><img src="assets/cards/lastdawn.svg" width="32%" alt="LastDawn — jogo em Unity"/></a>
+
+<br/><br/>
+
+<img src="assets/secoes/stack.svg" width="100%" alt="05 · Stack"/>
+
+<br/>
+
+<img src="https://skillicons.dev/icons?i=py,flask,fastapi,postgres,redis,docker,linux,nginx,githubactions,cs,dotnet,flutter,unity,git&theme=dark" alt="Python, Flask, FastAPI, PostgreSQL, Redis, Docker, Linux, nginx, GitHub Actions, C#, .NET, Flutter, Unity, Git"/>
+
+<br/><br/>
+
+<img src="assets/stack.svg" width="100%" alt="Backend: Python, Flask, FastAPI, SQLAlchemy, Waitress, pytest. Dados: PostgreSQL, SQL Server, Oracle, Redis, Pandas, DuckDB, Airflow. Infra: Docker, nginx, Linux e systemd, HashiCorp Vault, GitHub Actions. IA: Claude Code, MCP, Gemini, Groq. Também: C#/.NET, WinForms, ASP.NET MVC, Flutter, Unity."/>
+
+<br/><br/>
+
+<img src="assets/secoes/numeros.svg" width="100%" alt="06 · No GitHub"/>
+
+<img src="assets/gerado/github.svg" width="100%" alt="Contribuições, sequências, mapa de atividade e linguagens no GitHub"/>
+
+<br/><br/>
+
+<img src="assets/secoes/contato.svg" width="100%" alt="07 · Contato"/>
+
+<a href="mailto:widsonrodrigues3@gmail.com"><img src="assets/contato/email.svg" width="32%" alt="E-mail: widsonrodrigues3@gmail.com"/></a>&nbsp;<a href="https://www.linkedin.com/in/widsonaraujo"><img src="assets/contato/linkedin.svg" width="32%" alt="LinkedIn: in/widsonaraujo"/></a>&nbsp;<a href="https://github.com/Widson64x"><img src="assets/contato/github.svg" width="32%" alt="GitHub: @Widson64x"/></a>
+
+<br/><br/>
+
+<sub>Desenhado à mão em SVG · os números se atualizam sozinhos todo dia · <a href="scripts/">como é feito</a></sub>
+
+</div>
